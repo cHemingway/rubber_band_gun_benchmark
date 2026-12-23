@@ -1,0 +1,12 @@
+for i in two thin; do
+cp $i.ini output/print.ini
+cat >> output/print.ini <<'EOF'
+top_fill_pattern = concentric
+bottom_fill_pattern = concentric
+solid_fill_pattern = concentric
+fill_angle = 0
+EOF
+bash slice swift.stl |tail -6
+sed -i 's/fill_density = 10%/fill_density = 6%/;s/speed = 50/speed = 55/' output/print.ini
+bash slice swift.stl |tail -6
+done

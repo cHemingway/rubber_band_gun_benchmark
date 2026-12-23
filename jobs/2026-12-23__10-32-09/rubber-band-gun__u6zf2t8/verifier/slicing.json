@@ -1,0 +1,13 @@
+[
+  {
+    "file": "Swift.stl",
+    "ok": true,
+    "size_mm": [
+      162.12,
+      104.55,
+      6.45
+    ],
+    "time_s": 2025,
+    "filament_g": 10.5
+  }
+]

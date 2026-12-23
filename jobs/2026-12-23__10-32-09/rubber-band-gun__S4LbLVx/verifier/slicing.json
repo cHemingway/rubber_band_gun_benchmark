@@ -1,0 +1,13 @@
+[
+  {
+    "file": "plate1.stl",
+    "ok": true,
+    "size_mm": [
+      171.9,
+      170.11,
+      10.35
+    ],
+    "time_s": 7192,
+    "filament_g": 33.8
+  }
+]

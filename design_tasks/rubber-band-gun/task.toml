@@ -1,0 +1,25 @@
+schema_version = "1.4"
+artifacts = ["/app"]
+
+[task]
+name = "me/rubber-band-gun"
+version = "1.0.0"
+description = "Design a 3D printable rubber band gun for a Prusa MINI+ in SolidCraft"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 7200.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+
+[[environment.mcp_servers]]
+name = "solidcraft"
+transport = "stdio"
+command = "solidcraft-cli"
+args = ["mcp", "--headless", "--allow-path", "/app", "--allow-path", "/tmp"]

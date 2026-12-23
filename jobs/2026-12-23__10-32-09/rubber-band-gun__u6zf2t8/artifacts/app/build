@@ -1,0 +1,4 @@
+python3 -c 'import design'
+solidcraft-cli run swift.json --save swift.sc --out swift.stl --flat-faces compact --curved-faces chord --chord .012 --quiet || exit 1 
+bash slice swift.stl |tail -4
+python3 audit.py|head -1

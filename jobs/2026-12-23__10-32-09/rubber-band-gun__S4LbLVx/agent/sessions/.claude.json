@@ -1,0 +1,59 @@
+{
+  "mcpServers": {
+    "solidcraft": {
+      "type": "stdio",
+      "command": "solidcraft-cli",
+      "args": [
+        "mcp",
+        "--headless",
+        "--allow-path",
+        "/app",
+        "--allow-path",
+        "/tmp"
+      ]
+    }
+  },
+  "firstStartTime": "2026-12-23T10:32:23.782Z",
+  "firstStartVersion": "2.1.355",
+  "machineID": "31415d7bc82b22a58cd08ce56b200521a90459603bbb3798e15e38ce4851548c",
+  "seenNotifications": {},
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 15,
+  "userID": "350ce47984732527cf5a9cc0f007a9a582f13a2fc00fee57d2fc7453c450bb40",
+  "pluginUsage": {
+    "cc-plugin-agents-md@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1798021944237,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-privacy@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1798021944237,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-plugin-authoring@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1798021944237,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-flag-gate@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1798021944237,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-flag@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1798021944237,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-verbs@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1798021944237,
+      "lastUsedNumStartups": 0
+    }
+  },
+  "lowerAutoWindowAskedOf": [
+    "350ce47984732527cf5a9cc0f007a9a582f13a2fc00fee57d2fc7453c450bb40"
+  ],
+  "cachedExtraUsageDisabledReason": "out_of_credits"
+}

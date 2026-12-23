@@ -1,0 +1,2 @@
+prusa-slicer --load /opt/slicer/mini.ini --load output/print.ini --export-gcode "$1" --output plate.gcode 2>&1|tail -10
+grep -E '^; (filament used|estimated printing time|total filament used)' plate.gcode

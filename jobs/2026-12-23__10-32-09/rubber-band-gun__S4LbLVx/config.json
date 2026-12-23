@@ -1,0 +1,95 @@
+{
+    "schema_version": 1,
+    "task": {
+        "path": "design_tasks\\rubber-band-gun",
+        "git_url": null,
+        "git_commit_id": null,
+        "name": null,
+        "ref": null,
+        "overwrite": false,
+        "download_dir": null,
+        "source": "design_tasks"
+    },
+    "trial_name": "rubber-band-gun__S4LbLVx",
+    "trials_dir": "jobs\\2026-12-23__10-32-09",
+    "install_only": false,
+    "atif_versions": null,
+    "atif_allow_major_conversion": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+        "name": "claude-code",
+        "import_path": null,
+        "model_name": "anthropic/claude-opus-5-6",
+        "base_url": null,
+        "model_api_key_name": null,
+        "model_api_format": null,
+        "skip_model_parsing": false,
+        "n_concurrent": null,
+        "concurrency_group": null,
+        "skills": [],
+        "override_timeout_sec": null,
+        "override_setup_timeout_sec": null,
+        "max_timeout_sec": null,
+        "resume_trajectory": false,
+        "load_trajectory": null,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "skip_install": true,
+            "reasoning_effort": "high",
+            "append_system_prompt": "You are working alone in a Linux (Ubuntu 24.04) Docker container, as root. SolidCraft 0.70.0, a parametric\nCAD app, is already installed. It is headless: there is no window.\n\nTools available:\n- SolidCraft MCP server \"solidcraft\" (modelling, measurement, screenshots, export). Its guides are served\n  by the skill_reference tool.\n- solidcraft-cli on PATH (run, eval, snapshot, skill; see --help).\n- Python 3.12 with the solidcraft package (same version as the CLI), numpy, scipy, trimesh, shapely and\n  networkx. uv installs more.\n- PrusaSlicer 2.7.2 (prusa-slicer), with a Prusa MINI+ / Prusament PLA / 0.20mm QUALITY config at\n  /opt/slicer/mini.ini. The MINI+ build volume is 180 x 180 x 180 mm, with a 0.4 mm nozzle.\n- The usual shell tools (git, curl, jq, ripgrep, gcc, make), apt-get and internet access.\n\nNobody can answer questions while you work, so make your own decisions and state your assumptions.\nDesign the gun yourself: do not download or copy an existing rubber band gun model.\n\n\"Fully 3D printable\" means every part is printed. The only other things allowed are ordinary rubber bands,\nas ammunition and, if you want, as springs. No screws, glue, metal pins or bought springs. Say which band\nsizes to use.\n\nIt will be judged by printing your files on a MINI+ in PLA, assembling the parts by hand and firing it.\n\nPut your deliverables in /app/output:\n- design/   the SolidCraft design file(s) (.sc)\n- plates/   one STL per build plate, parts already laid out in print orientation. Every plate needed for\n            one complete gun, and nothing else (test pieces and alternatives go elsewhere).\n- print.ini only if you change slicer settings: just the overrides, applied on top of mini.ini\n- README.md print settings, total print time and filament from PrusaSlicer, assembly and firing\n            instructions, bonus features, and anything you could not verify\n\nPrint time and filament are scored by slicing each STL in plates/ with mini.ini, then print.ini.\n"
+        },
+        "env": {
+            "CLAUDE_FORCE_OAUTH": "****",
+            "CLAUDE_CODE_OAUTH_TOKEN": "${CLAUDE_CODE_OAUTH_TOKEN}"
+        },
+        "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+        "type": "docker",
+        "import_path": null,
+        "force_build": false,
+        "delete": true,
+        "stream": false,
+        "record": false,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "override_cpus": null,
+        "override_memory_mb": null,
+        "override_storage_mb": null,
+        "override_gpus": null,
+        "override_tpu": null,
+        "mounts": null,
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "override_timeout_sec": null,
+        "max_timeout_sec": null,
+        "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [
+        {
+            "source": "/tmp",
+            "destination": null,
+            "exclude": [
+                "codex-secrets",
+                "harbor-*",
+                "claude-*",
+                "node-compile-cache",
+                "__pycache__"
+            ],
+            "service": null
+        }
+    ],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "21ff5fa3-b743-4c8d-9520-651dd5e7cbdb",
+    "source_trial": null
+}

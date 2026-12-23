@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "solidcraft": {
+      "type": "stdio",
+      "command": "solidcraft-cli",
+      "args": [
+        "mcp",
+        "--headless",
+        "--allow-path",
+        "/app",
+        "--allow-path",
+        "/tmp"
+      ]
+    }
+  }
+}

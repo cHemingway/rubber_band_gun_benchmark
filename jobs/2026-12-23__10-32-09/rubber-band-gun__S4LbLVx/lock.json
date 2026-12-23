@@ -1,0 +1,62 @@
+{
+    "schema_version": 2,
+    "task": {
+        "name": "rubber-band-gun",
+        "version": "1.0.0",
+        "type": "local",
+        "digest": "sha256:1f86245db3a084e547f7813be7c75c9b03dfb3a2fc6860a6d7c53dc5282cdd55",
+        "source": "design_tasks",
+        "path": "design_tasks\\rubber-band-gun"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "name": "claude-code",
+        "model_name": "anthropic/claude-opus-5-6",
+        "skip_model_parsing": false,
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "skip_install": true,
+            "reasoning_effort": "high",
+            "append_system_prompt": "You are working alone in a Linux (Ubuntu 24.04) Docker container, as root. SolidCraft 0.70.0, a parametric\nCAD app, is already installed. It is headless: there is no window.\n\nTools available:\n- SolidCraft MCP server \"solidcraft\" (modelling, measurement, screenshots, export). Its guides are served\n  by the skill_reference tool.\n- solidcraft-cli on PATH (run, eval, snapshot, skill; see --help).\n- Python 3.12 with the solidcraft package (same version as the CLI), numpy, scipy, trimesh, shapely and\n  networkx. uv installs more.\n- PrusaSlicer 2.7.2 (prusa-slicer), with a Prusa MINI+ / Prusament PLA / 0.20mm QUALITY config at\n  /opt/slicer/mini.ini. The MINI+ build volume is 180 x 180 x 180 mm, with a 0.4 mm nozzle.\n- The usual shell tools (git, curl, jq, ripgrep, gcc, make), apt-get and internet access.\n\nNobody can answer questions while you work, so make your own decisions and state your assumptions.\nDesign the gun yourself: do not download or copy an existing rubber band gun model.\n\n\"Fully 3D printable\" means every part is printed. The only other things allowed are ordinary rubber bands,\nas ammunition and, if you want, as springs. No screws, glue, metal pins or bought springs. Say which band\nsizes to use.\n\nIt will be judged by printing your files on a MINI+ in PLA, assembling the parts by hand and firing it.\n\nPut your deliverables in /app/output:\n- design/   the SolidCraft design file(s) (.sc)\n- plates/   one STL per build plate, parts already laid out in print orientation. Every plate needed for\n            one complete gun, and nothing else (test pieces and alternatives go elsewhere).\n- print.ini only if you change slicer settings: just the overrides, applied on top of mini.ini\n- README.md print settings, total print time and filament from PrusaSlicer, assembly and firing\n            instructions, bonus features, and anything you could not verify\n\nPrint time and filament are scored by slicing each STL in plates/ with mini.ini, then print.ini.\n"
+        },
+        "env": {
+            "CLAUDE_FORCE_OAUTH": "****",
+            "CLAUDE_CODE_OAUTH_TOKEN": "${CLAUDE_CODE_OAUTH_TOKEN}"
+        },
+        "mcp_servers": []
+    },
+    "bridge_inputs": {},
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "stream": false,
+        "record": false,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "disable": false,
+        "environment_mode": "separate"
+    },
+    "artifacts": [
+        {
+            "source": "/tmp",
+            "exclude": [
+                "codex-secrets",
+                "harbor-*",
+                "claude-*",
+                "node-compile-cache",
+                "__pycache__"
+            ]
+        }
+    ],
+    "override_error_policy": {}
+}
