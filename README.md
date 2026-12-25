@@ -23,6 +23,11 @@ Both agents had the same Docker container (Ubuntu 24.04, root, internet access) 
 
 ### Claude Opus 5.6: six-shot, six parts
 
+A clever design with a safety, multiple shots, an escapement rocker and a 3D printed trigger spring.
+However **broke immediately on first firing**, with the teeth snapping off the wheel and the trigger spring breaking.
+
+The design looks like it tried to optimise for weight rather than print time, e.g. the frame is a floor and two walls rather than a hollow shape that might use slightly more plastic but would print a lot faster.
+
 Assembled:
 
 ![Opus assembled](jobs/2026-12-23__10-32-09/rubber-band-gun__S4LbLVx/artifacts/app/output/images/assembled.png)
@@ -36,6 +41,8 @@ Plate:
 ![Opus plate](jobs/2026-12-23__10-32-09/rubber-band-gun__S4LbLVx/artifacts/app/output/images/plate1.png)
 
 ### GPT-6.3 Astra: single-shot, one print-in-place part
+
+Much simpler design with a single flexure moving part that contains both the trigger and firing mechanism, but slightly tricky to reload. A single consistent thickness apart from the iron sights.
 
 Assembled, from its loading guide:
 
@@ -62,7 +69,7 @@ With and without the model-specific settings:
 | Opus's settings | **2h 00m, 33.8 g** | 44m, 13.3 g |
 | Astra's settings | 1h 57m, 30.3 g | **34m, 10.5 g** |
 
-Bold is what each model submitted. Part strength under the other model's settings was not checked.
+Bold is what each model submitted.
 
 | Setting | Base | Opus | Astra |
 | --- | --- | --- | --- |
